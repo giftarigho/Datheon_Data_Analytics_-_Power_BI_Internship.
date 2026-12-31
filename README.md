@@ -5,4 +5,6 @@ Still building...
 
 I had serious headache trubleshooting how to merge my github and my vs code editor together😂😂😂😂
 
-Thanks to chatgpt
+Thanks to chatgpt.
+
+Never been easy though, just want to test my pull 😉
